@@ -1,5 +1,7 @@
 # Pruebas automatizadas E2E con Playwright
 
+[![Playwright Tests](https://github.com/Saisawa1/pruebas-automatizadas-playwright/actions/workflows/playwright.yml/badge.svg)](https://github.com/Saisawa1/pruebas-automatizadas-playwright/actions/workflows/playwright.yml)
+
 Pruebas **end-to-end** automatizadas con **Playwright + TypeScript**, organizadas con el patrón
 **Page Object Model** y ejecutadas automáticamente en **GitHub Actions** en cada *push*.
 
