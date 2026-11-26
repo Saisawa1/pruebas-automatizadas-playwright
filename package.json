@@ -1,0 +1,17 @@
+{
+  "name": "pruebas-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas end-to-end automatizadas con Playwright y Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "author": "Julian Cano Bustamante",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}

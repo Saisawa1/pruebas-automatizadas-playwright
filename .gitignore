@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Resultados de Playwright (se generan al ejecutar)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Sistema
+desktop.ini
+Thumbs.db
